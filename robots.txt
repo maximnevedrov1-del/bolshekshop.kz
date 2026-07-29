@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bolshekshop.kz/sitemap.xml
+
+# Запрет на дублирование контента
+Disallow: /?*
+Disallow: /*?*
+
+# Запрет на служебные страницы
+Disallow: /404.html
