@@ -1,130 +1,81 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://bolshekshop.kz/</loc><priority>1.0</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/about.html</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/faq.html</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/toyota.html</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/lexus.html</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/nissan.html</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/korea.html</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/chery.html</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/geely.html</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/changan.html</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
 
-  <url>
-    <loc>https://bolshekshop.kz/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <!-- Toyota models -->
+  <url><loc>https://bolshekshop.kz/landing/toyota-camry-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/toyota-corolla-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/toyota-rav4-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/toyota-prado-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/toyota-land-cruiser-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/toyota-hilux-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
 
-  <url>
-    <loc>https://bolshekshop.kz/toyota.html</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
+  <!-- Lexus models -->
+  <url><loc>https://bolshekshop.kz/landing/lexus-rx-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/lexus-gx-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/lexus-lx570-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/lexus-es-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/lexus-is-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/lexus-nx-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
 
-  <url>
-    <loc>https://bolshekshop.kz/lexus.html</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
+  <!-- Nissan models -->
+  <url><loc>https://bolshekshop.kz/landing/nissan-qashqai-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/nissan-xtrail-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/nissan-tiida-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/nissan-almera-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/nissan-pathfinder-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/nissan-navara-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
 
-  <url>
-    <loc>https://bolshekshop.kz/nissan.html</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
+  <!-- Hyundai models -->
+  <url><loc>https://bolshekshop.kz/landing/hyundai-tucson-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/hyundai-creta-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/hyundai-accent-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/hyundai-elantra-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/hyundai-santa-fe-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/hyundai-sonata-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
 
-  <url>
-    <loc>https://bolshekshop.kz/korea.html</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
+  <!-- Kia models -->
+  <url><loc>https://bolshekshop.kz/landing/kia-sportage-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/kia-sorento-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/kia-rio-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/kia-ceed-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/kia-optima-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/kia-carnival-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
 
-  <url>
-    <loc>https://bolshekshop.kz/chery.html</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
+  <!-- Chery models -->
+  <url><loc>https://bolshekshop.kz/landing/chery-tiggo-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/chery-tiggo-4-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/chery-tiggo-7-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/chery-arrizo-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/chery-exeed-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
 
-  <url>
-    <loc>https://bolshekshop.kz/geely.html</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
+  <!-- Geely models -->
+  <url><loc>https://bolshekshop.kz/landing/geely-coolray-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/geely-atlas-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/geely-tugella-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/geely-emgrand-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/geely-monjaro-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
 
-  <url>
-    <loc>https://bolshekshop.kz/changan.html</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
+  <!-- Changan models -->
+  <url><loc>https://bolshekshop.kz/landing/changan-cs35-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/changan-cs55-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/changan-cs75-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/changan-cs95-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/landing/changan-alsvin-zapchasti.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
 
-  <url>
-    <loc>https://bolshekshop.kz/about.html</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+  <!-- Categories -->
+  <url><loc>https://bolshekshop.kz/landing/tormoznye-kolodki-almaty.html</loc><priority>0.7</priority><changefreq>weekly</changefreq></url>
 
-  <url>
-    <loc>https://bolshekshop.kz/faq.html</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://bolshekshop.kz/articles/kak-podobrat-zapchasti-po-vin.html</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://bolshekshop.kz/articles/original-vs-analog.html</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://bolshekshop.kz/articles/stoimost-to-toyota-camry.html</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://bolshekshop.kz/articles/zamena-masla-dvigatelya.html</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://bolshekshop.kz/articles/vybor-tormoznyh-kolodok.html</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://bolshekshop.kz/articles/zapchasti-kitajskih-avto.html</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://bolshekshop.kz/articles/opt-zapchasti-almaty.html</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://bolshekshop.kz/articles/dostavka-zapchastei-kazahstan.html</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
+  <!-- Articles -->
+  <url><loc>https://bolshekshop.kz/articles/kak-podobrat-zapchasti-po-vin.html</loc><priority>0.6</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://bolshekshop.kz/articles/original-vs-analog.html</loc><priority>0.6</priority><changefreq>monthly</changefreq></url>
 </urlset>

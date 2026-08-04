@@ -1,11 +1,20 @@
 User-agent: *
 Allow: /
+Allow: /landing/
+Allow: /articles/
 
 Sitemap: https://bolshekshop.kz/sitemap.xml
 
-# Запрет на дублирование контента
-Disallow: /?*
-Disallow: /*?*
-
-# Запрет на служебные страницы
 Disallow: /404.html
+
+# Googlebot
+User-agent: Googlebot
+Allow: /
+
+# Yandex
+User-agent: Yandex
+Allow: /
+
+# Bing
+User-agent: Bingbot
+Allow: /
