@@ -5,7 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Страница не найдена — BolshekShop</title>
 <meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#07070a">
 <link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/png" href="images/favicon.png">
 <style>
 .error-page {
   min-height: 100vh;
@@ -14,25 +16,32 @@
   justify-content: center;
   text-align: center;
   padding: 40px 20px;
+  position: relative;
+  z-index: 10;
 }
 .error-code {
+  font-family: 'Space Grotesk', sans-serif;
   font-size: 120px;
   font-weight: 800;
-  color: #1a237e;
+  color: var(--accent);
   line-height: 1;
   margin-bottom: 16px;
+  text-shadow: 0 0 40px rgba(255, 107, 53, 0.4);
 }
 .error-title {
-  font-size: 24px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 28px;
   font-weight: 600;
   margin-bottom: 12px;
+  color: var(--text);
 }
 .error-text {
-  color: #5a5a7a;
+  color: var(--text-secondary);
   margin-bottom: 32px;
   max-width: 400px;
   margin-left: auto;
   margin-right: auto;
+  line-height: 1.6;
 }
 .error-actions {
   display: flex;
@@ -44,14 +53,18 @@
 </head>
 <body>
 
+<div class="mesh-bg"></div>
+<div class="grid-overlay"></div>
+<div class="noise"></div>
+
 <section class="error-page">
   <div>
     <div class="error-code">404</div>
     <h1 class="error-title">Страница не найдена</h1>
     <p class="error-text">Возможно, она была удалена или вы перешли по неверной ссылке. Попробуйте вернуться на главную или связаться с нами.</p>
     <div class="error-actions">
-      <a href="index.html" class="btn btn-primary">На главную</a>
-      <a href="https://wa.me/77072472364" class="btn btn-outline" target="_blank">Написать в WhatsApp</a>
+      <a href="/" class="btn btn-primary">На главную</a>
+      <a href="https://wa.me/77072472364" class="btn btn-secondary" target="_blank">Написать в WhatsApp</a>
     </div>
   </div>
 </section>
