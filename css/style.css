@@ -1388,6 +1388,51 @@ img { max-width: 100%; height: auto; }
 }
 
 /* ============================================
+   MOBILE BOTTOM ACTION BAR
+   ============================================ */
+.mobile-bottom-bar {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 150;
+  background: rgba(7, 7, 10, 0.95);
+  backdrop-filter: blur(20px);
+  border-top: 1px solid var(--border);
+  padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+  gap: 10px;
+}
+
+.mobile-bottom-bar .btn-call,
+.mobile-bottom-bar .btn-wa-bar {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 16px;
+  border-radius: var(--radius);
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  transition: var(--transition);
+}
+
+.mobile-bottom-bar .btn-call {
+  background: linear-gradient(135deg, #ff6b35, #ff8c5a);
+}
+
+.mobile-bottom-bar .btn-wa-bar {
+  background: linear-gradient(135deg, #25d366, #128c7e);
+}
+
+.mobile-bottom-bar .btn-call:active,
+.mobile-bottom-bar .btn-wa-bar:active {
+  transform: scale(0.96);
+}
+
+/* ============================================
    RESPONSIVE
    ============================================ */
 @media (max-width: 1024px) {
@@ -1435,67 +1480,257 @@ img { max-width: 100%; height: auto; }
 }
 
 @media (max-width: 768px) {
+  .mobile-bottom-bar {
+    display: flex;
+  }
+
+  body {
+    padding-bottom: 70px;
+  }
+
+  .whatsapp-float {
+    bottom: 82px;
+    right: 16px;
+    width: 52px;
+    height: 52px;
+  }
+
   .hero {
-    padding: 60px 0 80px;
+    padding: 40px 0 60px;
   }
-  
+
   .hero h1 {
-    font-size: 36px;
+    font-size: 32px;
+    letter-spacing: -0.5px;
+    line-height: 1.1;
   }
-  
+
+  .hero-subtitle {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+    padding: 16px 24px;
+    font-size: 16px;
+  }
+
+  .hero-stats {
+    flex-direction: row;
+    gap: 16px;
+    justify-content: space-around;
+  }
+
+  .hero-stat {
+    text-align: center;
+  }
+
+  .hero-stat .num {
+    font-size: 24px;
+  }
+
   .nav, .phone-link {
     display: none;
   }
-  
+
   .menu-toggle {
     display: flex;
   }
-  
+
   .btn-wa span {
     display: none;
   }
-  
+
   .catalog-grid {
     grid-template-columns: 1fr;
+    gap: 14px;
   }
-  
+
+  .catalog-card {
+    padding: 24px 20px;
+  }
+
+  .catalog-card .brand-icon {
+    width: 56px;
+    height: 56px;
+    font-size: 24px;
+  }
+
   .parts-grid {
     grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
   }
-  
+
+  .parts-item {
+    padding: 16px 8px;
+    font-size: 12px;
+  }
+
+  .parts-item .icon {
+    font-size: 22px;
+  }
+
   .advantages-grid {
     grid-template-columns: 1fr;
+    gap: 14px;
   }
-  
+
+  .advantage-card {
+    padding: 28px 20px;
+  }
+
   .steps {
     flex-direction: column;
     align-items: center;
+    gap: 0;
   }
-  
+
+  .step {
+    max-width: 100%;
+    width: 100%;
+    padding: 20px 0;
+  }
+
   .step-arrow {
     transform: rotate(90deg);
-    margin: 8px 0;
+    margin: 4px 0;
   }
-  
+
   .reviews-grid {
     grid-template-columns: 1fr;
+    gap: 14px;
   }
-  
+
+  .review-card {
+    padding: 24px 20px;
+  }
+
   .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .vin-form {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .vin-input, .vin-phone {
+    padding: 16px 18px;
+    font-size: 16px;
+  }
+
+  .vin-form .btn {
+    width: 100%;
+    padding: 16px;
+    font-size: 16px;
+  }
+
+  .section-header h2 {
+    font-size: 26px;
+  }
+
+  .section-header p {
+    font-size: 15px;
+  }
+
+  .vin-card {
+    padding: 28px 16px;
+  }
+
+  .contacts-grid {
     grid-template-columns: 1fr;
     gap: 32px;
   }
-  
-  .vin-form {
+
+  .contacts-map {
+    min-height: 280px;
+  }
+
+  .contacts-map iframe {
+    min-height: 280px;
+  }
+
+  .contacts-info h2 {
+    font-size: 28px;
+    margin-bottom: 24px;
+  }
+
+  .contacts-buttons {
     flex-direction: column;
   }
-  
-  .section-header h2 {
-    font-size: 28px;
+
+  .contacts-buttons .btn {
+    width: 100%;
+    padding: 16px;
+    font-size: 16px;
   }
-  
-  .vin-card {
-    padding: 32px 20px;
+
+  .top-bar {
+    font-size: 11px;
+    padding: 8px 0;
+  }
+
+  .top-bar .container {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .header-inner {
+    padding: 12px 16px;
+    gap: 12px;
+  }
+
+  .logo-mark {
+    width: 38px;
+    height: 38px;
+    font-size: 18px;
+  }
+
+  .logo-text {
+    font-size: 16px;
+  }
+
+  .mobile-menu a {
+    font-size: 20px;
+  }
+
+  .catalog-cta {
+    padding: 24px 16px;
+  }
+
+  .how-section {
+    padding: 60px 0;
+  }
+
+  .contacts-section {
+    padding: 60px 0;
+  }
+
+  .reviews-section {
+    padding: 60px 0;
+  }
+
+  .advantages-section {
+    padding: 60px 0;
+  }
+
+  .catalog-section {
+    padding: 60px 0;
+  }
+
+  .parts-section {
+    padding: 50px 0;
+  }
+
+  .vin-section {
+    padding: 50px 0;
   }
 }
 
@@ -1503,19 +1738,36 @@ img { max-width: 100%; height: auto; }
   .hero h1 {
     font-size: 28px;
   }
-  
+
   .hero-stats {
-    flex-direction: column;
-    gap: 20px;
+    gap: 12px;
   }
-  
+
+  .hero-stat .num {
+    font-size: 22px;
+  }
+
   .btn {
-    padding: 12px 20px;
-    font-size: 14px;
+    padding: 14px 20px;
+    font-size: 15px;
   }
-  
+
   .logo-text {
-    font-size: 16px;
+    font-size: 15px;
+  }
+
+  .container {
+    padding: 0 16px;
+  }
+
+  .mobile-bottom-bar .btn-call,
+  .mobile-bottom-bar .btn-wa-bar {
+    font-size: 14px;
+    padding: 12px 10px;
+  }
+
+  .float-card {
+    display: none;
   }
 }
 
