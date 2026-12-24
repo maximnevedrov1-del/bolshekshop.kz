@@ -1,0 +1,7 @@
+# Служебные документы не публикуются на сайте
+exclude:
+  - ANALYTICS_SETUP.md
+  - DNS_SETUP.md
+  - README.md
+  - SEO_PLAN.md
+  - SEO_STRATEGY.md
